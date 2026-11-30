@@ -86,7 +86,7 @@ sourceSets {
     }
 }
 
-val mockitoVersion = "5.24.0"
+val mockitoVersion = "5.25.0"
 
 // Mockito is attached as Java agent, because attaching itself dynamically will no longer work in future JDKs
 // see https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
